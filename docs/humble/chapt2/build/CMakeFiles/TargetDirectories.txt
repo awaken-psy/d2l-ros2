@@ -1,0 +1,3 @@
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/build/CMakeFiles/first_node.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/build/CMakeFiles/edit_cache.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/build/CMakeFiles/rebuild_cache.dir

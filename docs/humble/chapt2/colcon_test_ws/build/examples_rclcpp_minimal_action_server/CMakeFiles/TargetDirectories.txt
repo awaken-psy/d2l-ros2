@@ -1,0 +1,11 @@
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/uninstall.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/examples_rclcpp_minimal_action_server_uninstall.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/action_server_member_functions.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/action_server_not_composable.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/test.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/edit_cache.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/rebuild_cache.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/list_install_components.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/install.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/install/local.dir
+/home/awaken/Desktop/ros2_learning/d2l-ros2/docs/humble/chapt2/colcon_test_ws/build/examples_rclcpp_minimal_action_server/CMakeFiles/install/strip.dir
